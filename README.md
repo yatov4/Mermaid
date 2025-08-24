@@ -1,3 +1,6 @@
+# AWS Architecture Flowchart
+
+```mermaid
 flowchart TD
     subgraph User [User Device]
         U[Browser]
